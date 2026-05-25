@@ -1,0 +1,8 @@
+com\claimsync\ai\dto\ClassifyRequest.class
+com\claimsync\ai\controller\AiController.class
+com\claimsync\ai\repository\AiLogRepository.class
+com\claimsync\ai\AiServiceApplication.class
+com\claimsync\ai\dto\ClassifyResponse.class
+com\claimsync\ai\config\GeminiConfig.class
+com\claimsync\ai\service\AiService.class
+com\claimsync\ai\entity\AiLog.class

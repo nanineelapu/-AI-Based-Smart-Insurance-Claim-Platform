@@ -1,0 +1,8 @@
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\ai-service\src\main\java\com\claimsync\ai\controller\AiController.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\ai-service\src\main\java\com\claimsync\ai\dto\ClassifyRequest.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\ai-service\src\main\java\com\claimsync\ai\dto\ClassifyResponse.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\ai-service\src\main\java\com\claimsync\ai\AiServiceApplication.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\ai-service\src\main\java\com\claimsync\ai\entity\AiLog.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\ai-service\src\main\java\com\claimsync\ai\repository\AiLogRepository.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\ai-service\src\main\java\com\claimsync\ai\config\GeminiConfig.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\ai-service\src\main\java\com\claimsync\ai\service\AiService.java

@@ -1,0 +1,14 @@
+com\claimsync\policy\dto\CoverageCheckResponse$CoverageCheckResponseBuilder.class
+com\claimsync\policy\entity\Beneficiary.class
+com\claimsync\policy\client\UserClient.class
+com\claimsync\policy\repository\BeneficiaryRepository.class
+com\claimsync\policy\entity\Policy.class
+com\claimsync\policy\controller\PolicyController.class
+com\claimsync\policy\repository\PolicyRepository.class
+com\claimsync\policy\entity\PolicyStatus.class
+com\claimsync\policy\service\PolicyService.class
+com\claimsync\policy\client\UserDto.class
+com\claimsync\policy\entity\PolicyType.class
+com\claimsync\policy\PolicyServiceApplication.class
+com\claimsync\policy\dto\PolicyDto.class
+com\claimsync\policy\dto\CoverageCheckResponse.class

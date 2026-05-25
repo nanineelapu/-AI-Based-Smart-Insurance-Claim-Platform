@@ -1,0 +1,15 @@
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\user-service\src\main\java\com\claimsync\user\dto\UserDto.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\user-service\src\main\java\com\claimsync\user\dto\AuthResponse.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\user-service\src\main\java\com\claimsync\user\security\SecurityConfig.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\user-service\src\main\java\com\claimsync\user\UserServiceApplication.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\user-service\src\main\java\com\claimsync\user\controller\UserController.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\user-service\src\main\java\com\claimsync\user\dto\RegisterRequest.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\user-service\src\main\java\com\claimsync\user\repository\AuditLogRepository.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\user-service\src\main\java\com\claimsync\user\entity\AuditLog.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\user-service\src\main\java\com\claimsync\user\service\AuthService.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\user-service\src\main\java\com\claimsync\user\security\JwtService.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\user-service\src\main\java\com\claimsync\user\entity\Role.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\user-service\src\main\java\com\claimsync\user\controller\AuthController.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\user-service\src\main\java\com\claimsync\user\repository\UserRepository.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\user-service\src\main\java\com\claimsync\user\dto\AuthRequest.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\user-service\src\main\java\com\claimsync\user\entity\User.java

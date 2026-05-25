@@ -1,0 +1,13 @@
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\policy-service\src\main\java\com\claimsync\policy\controller\PolicyController.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\policy-service\src\main\java\com\claimsync\policy\dto\PolicyDto.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\policy-service\src\main\java\com\claimsync\policy\repository\BeneficiaryRepository.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\policy-service\src\main\java\com\claimsync\policy\entity\PolicyStatus.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\policy-service\src\main\java\com\claimsync\policy\service\PolicyService.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\policy-service\src\main\java\com\claimsync\policy\entity\PolicyType.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\policy-service\src\main\java\com\claimsync\policy\entity\Beneficiary.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\policy-service\src\main\java\com\claimsync\policy\PolicyServiceApplication.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\policy-service\src\main\java\com\claimsync\policy\client\UserClient.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\policy-service\src\main\java\com\claimsync\policy\client\UserDto.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\policy-service\src\main\java\com\claimsync\policy\entity\Policy.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\policy-service\src\main\java\com\claimsync\policy\repository\PolicyRepository.java
+E:\AI BASED SMART INSURANCE CLAIM PLATFORM\backend\policy-service\src\main\java\com\claimsync\policy\dto\CoverageCheckResponse.java

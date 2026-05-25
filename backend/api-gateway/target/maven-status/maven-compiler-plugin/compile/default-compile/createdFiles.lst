@@ -1,0 +1,2 @@
+com\claimsync\gateway\ApiGatewayApplication.class
+com\claimsync\gateway\filter\JwtAuthFilter.class
